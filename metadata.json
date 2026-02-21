@@ -1,0 +1,7 @@
+{
+  "name": "v1 Medical Wallet (FHIR Compliant)",
+  "description": "A production-ready, HL7 FHIR-compliant medical records wallet. Securely manage patient data, generate short-lived consent QR codes, and provide role-based access for doctors and staff.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
